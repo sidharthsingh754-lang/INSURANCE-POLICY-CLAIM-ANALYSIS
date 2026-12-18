@@ -1,22 +1,11 @@
-# Siddharth Singh
-
-**Location:** Howrah, West Bengal, India  
-**Email:** sidharthsingh754@gmail.com  
-
-## About Me
-
-First-year Bachelor of Business Administration (BBA General) student at Bhawanipur Global Campus, Kolkata (admitted 2026), with a strong academic foundation across secondary and higher secondary education. Focused on building core management, analytical, and communication skills for early-career business roles.
-
-## Education
-
-- **Bachelor of Business Administration (BBA General)** — Bhawanipur Global Campus, Kolkata  
-  *1st Year (Admitted 2026) | In Progress*
-- **Higher Secondary (Class XII)** — Educare International School  
-  *Completed*
-- **Secondary (Class X)** — M.C. Kejriwal Vidyapeeth  
-  *Completed*
-
-## Contact
-
-- **Email:** [sidharthsingh754@gmail.com](mailto:sidharthsingh754@gmail.com)
-- **Location:** Howrah, West Bengal, India
+Project Title: Insurance Policy Claims Analysis & Predictive ModelingProject OverviewThis project analyzes historical insurance policy and claims data to uncover key cost drivers, identify claim frequency patterns, and build machine learning models that predict claim likelihood (or flag potentially fraudulent claims). By turning raw policy records into actionable insights, this pipeline helps insurers optimize risk assessment, speed up claim validation, and reduce financial losses.   ObjectivesExploratory Data Analysis (EDA): Understand claim distributions across demographics, policy types, geographic regions, and coverage amounts.   Data Preprocessing & Feature Engineering: Clean missing values, handle skewed distributions/outliers, encode categorical variables, and scale numerical features.   Predictive Modeling: Train, tune, and compare classification/regression models (such as Logistic Regression, Random Forest, and XGBoost) to predict claim occurrences or fraud risk.   Interactive Deployment (Optional): Wrap the best-performing model in a lightweight web app (e.g., Streamlit) so users can input policy details and receive real-time risk predictions.   Tech StackLanguage: Python 3.9+Data Manipulation: Pandas, NumPyVisualization: Matplotlib, SeabornMachine Learning: Scikit-learn, XGBoostModel Persistence & UI: Joblib, Streamlit (or Flask)Environment: Jupyter Notebook / Google ColabProject WorkflowData Ingestion & Cleaning: Load policy and claims CSV datasets into Pandas, remove duplicates, and impute missing values (median for skewed numerical fields, mode for categorical fields).   Exploratory Analysis: Plot histograms, box plots, correlation heatmaps, and categorical count plots to visualize claim severity, high-risk segments, and potential anomalies.   Feature Engineering & Encoding: Create derived features (e.g., claim-to-premium ratio, policy tenure) and apply one-hot or label encoding to categorical columns.   Model Training & Comparison: Split data (80/20 train-test split) and evaluate Logistic Regression, Random Forest, and XGBoost using cross-validation.   Evaluation: Assess performance using Accuracy, Precision, Recall, F1-Score, Confusion Matrix, and ROC-AUC curve (prioritizing Recall and F1-Score for imbalanced fraud/claim datasets).   Feature Importance: Extract the top predictors influencing claim approvals or risk scores to provide business interpretability.Suggested Folder Structureinsurance-claims-analysis/
+├── data/
+│   └── insurance_claims.csv
+├── notebooks/
+│   └── claims_eda_and_modeling.ipynb
+├── models/
+│   └── best_model.pkl
+├── app.py                  # Streamlit web app for live predictions
+├── requirements.txt
+└── README.md
+Short Version (for a Resume)Insurance Policy Claims Analysis | Python, Pandas, Scikit-learn, XGBoost, Streamlit   Performed end-to-end EDA, data cleaning, and feature engineering on insurance policy records to identify primary risk and cost drivers.   Trained and compared Logistic Regression, Random Forest, and XGBoost classifiers using k-fold cross-validation and ROC-AUC/F1-score metrics.   Deployed the best-performing model via a Streamlit interface for real-time claim risk prediction and feature importance visualization.
